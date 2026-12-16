@@ -1,0 +1,8 @@
+{
+  "name": "Remix RawPrint",
+  "description": "Free always-on ESC/POS thermal print service and bridge for Bluetooth, Wi-Fi/LAN, and USB printers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

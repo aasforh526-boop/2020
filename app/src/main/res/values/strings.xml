@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">RawPrint</string>
+    <string name="app_tagline">طباعة حرارية مجانية ودائمة</string>
+    <string name="print_service_name">RawPrint Thermal</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_printers">الطابعات</string>
+    <string name="nav_studio">طباعة سريعة</string>
+    <string name="nav_history">السجل</string>
+
+    <string name="service_notification_channel_name">خدمة الطباعة الدائمة</string>
+    <string name="service_notification_channel_desc">تُبقي خادم الطباعة وجسر RawBT قيد التشغيل الدائم في الخلفية</string>
+    <string name="service_notification_title">خدمة RawPrint نشطة</string>
+    <string name="service_notification_body">جاهز للطباعة • المنفذ 9100 و 40213</string>
+    <string name="service_action_stop">إيقاف</string>
+
+    <string name="status_service_running">الخدمة شغالة دائماً</string>
+    <string name="status_service_stopped">الخدمة متوقفة</string>
+    <string name="btn_start_service">تشغيل الخدمة الدائمة</string>
+    <string name="btn_stop_service">إيقاف الخدمة</string>
+
+    <string name="action_test_print">طباعة تجريبية</string>
+    <string name="action_open_drawer">فتح الدرج</string>
+    <string name="action_feed_cut">تغذية وقص</string>
+
+    <string name="no_printer_selected">لم يتم اختيار طابعة افتراضية</string>
+    <string name="add_printer_hint">أضف طابعة بلوتوث أو شبكة Wi-Fi أو USB للبدء</string>
+
+    <string name="msg_usb_permission_required">يرجى السماح بالوصول لطابعة USB</string>
+    <string name="msg_bt_permission_required">يرجى منح إذن البلوتوث للاتصال بالطابعة</string>
+</resources>
